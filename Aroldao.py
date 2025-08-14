@@ -1,0 +1,10 @@
+import pyautogui as aut
+# aut.mouseInfo()
+aut.alert(text='vamos começar?', title='caixa de mensagem', button='OK')
+aut.press('win')
+aut.write('github', interval=0.5)
+aut.press('enter')
+aut.sleep(2)
+aut.moveTo(249,385)
+aut.click()
+aut.sleep(2)
